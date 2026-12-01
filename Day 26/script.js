@@ -1,6 +1,6 @@
 //DOM Elements//
 
-const form= document.getElementsById('inquiry-form');
+const form= document.getElementById('inquiry-form');
 const statusMessage= document.getElementById('form-status');
 const submitBtn= document.getElementById('submit-btn');
 
