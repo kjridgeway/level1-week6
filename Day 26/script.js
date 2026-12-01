@@ -3,6 +3,7 @@
 const form= document.getElementById('inquiry-form');
 const statusMessage= document.getElementById('form-status');
 const submitBtn= document.getElementById('submit-btn');
+const responseMessage = document.querySelector("#response-message");
 
 //Event Listeners//
 form.addEventListener('submit', function(event){
