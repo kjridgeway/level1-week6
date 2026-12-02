@@ -21,11 +21,11 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your starting three titles: TODO
-- Observed starting `.length` and index `0` value: TODO
-- Fourth title added with `.push()` and observed new length: TODO
-- Explain how an array string becomes a DOM list item: TODO
-- Explain why the clear operation is before the loop: TODO
+- Your starting three titles: Pikachu's Thunder Training, Eevee's Evolution Practice, Bulbasaur's Garden Adventure
+- Observed starting `.length` and index `0` value: Starting length: 3 | Index 0: Pikachu's Thunder Training
+- Fourth title added with `.push()` and observed new length: Charmander's Fire Training | New Length 4
+- Explain how an array string becomes a DOM list item: I put the activity names into a list and JavaScript takes each name one at a time, creates a spot for it on the webpage, and adds it to the list so visitors can see all the activities.
+- Explain why the clear operation is before the loop: The clear operation comes before the loop so the old list is removed before adding the activities once again. This prevents the same activities from showing up multiple times if the function runs more than once.
 - Repeat-render observation and any issue/repair: TODO
 
 ## Ready for review
