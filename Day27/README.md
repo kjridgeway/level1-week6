@@ -30,9 +30,9 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [X] Required behavior works in this day's own page.
+- [X] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [X] These explanations match your own element/function names and data.
+- [X] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
