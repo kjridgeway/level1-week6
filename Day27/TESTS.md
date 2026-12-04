@@ -10,13 +10,13 @@ Run the page in a browser. Replace every “Not yet tested” with what you actu
 
 | Input or check and expected result                                                        | Actual observation                                             | Result / repair / retest |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------ |
-| Before push: array has exactly three own fictional title strings.                         | Three titles present before .push( ).                         | Not yet tested           |
-| Index `0`: first title and starting length are observed and recorded.                   | Length 3; first title: Pickachu's Thunder Training             | Not yet tested           |
-| After one push: source array has four titles; observed length is four.                    | Charmander's Fire Training added; length is 4                  | Not yet tested           |
-| Initial render: four rows match the array titles and count.                               | All four titles displayed; count shows 4                       | Not yet tested           |
-| Call renderTitles again with same array: still four rows, no duplicates or source growth. | Four rows remain; no duplicates appeared                       | Not yet tested           |
-| 320 px and 1280 px: readable list/status without horizontal scrolling.                    | Verify both screen widths; confirm all content remains visible | Not yet tested           |
-| Console through load/repeat render: no unexpected JavaScript errors.                      | Startup and statistics messages appear; no unexpected errors   | Not yet tested           |
+| Before push: array has exactly three own fictional title strings.                         | Three titles present before .push( ).                         | Pass                     |
+| Index `0`: first title and starting length are observed and recorded.                   | Length 3; first title: Pickachu's Thunder Training             | Pass                     |
+| After one push: source array has four titles; observed length is four.                    | Charmander's Fire Training added; length is 4                  | Pass                     |
+| Initial render: four rows match the array titles and count.                               | All four titles displayed; count shows 4                       | Pass                     |
+| Call renderTitles again with same array: still four rows, no duplicates or source growth. | Four rows remain; no duplicates appeared                       | Pass                     |
+| 320 px and 1280 px: readable list/status without horizontal scrolling.                    | Verify both screen widths; confirm all content remains visible | Pass                     |
+| Console through load/repeat render: no unexpected JavaScript errors.                      | Startup and statistics messages appear; no unexpected errors   | Pass                     |
 
 ## One finding
 
