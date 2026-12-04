@@ -1,44 +1,62 @@
-// Day 26 TODO: select the form, input, and feedback element.
-// TODO: register a submit listener on the form, not only a click listener.
-// TODO: prevent default submission; read and trim the current input value.
-// TODO: give useful blank/whitespace feedback or a fictional greeting.
-// TODO: use textContent for the visible result. No completed answer is supplied.
+
+// SECTION 1: Create your contact array.
+
+const contacts = [
+    {
+        title: "Kelli Ridgeway",
+        topic: "Customer Experience",
+        minutes: 15
+    },
+    {
+        title: "Morgan Ellis",
+        topic: "Technical Support",
+        minutes: 30
+    },
+    {
+        title: "Jamie Parker",
+        topic: "General Inquiries",
+        minutes: 10
+    }
+];
 
 
+// SECTION 2: Select your HTML elements.
 
-console.log("Day 26: Form Handling");
+const activityList = document.querySelector("#activity-list");
+const activityStatus = document.querySelector("#activity-status");
 
-// Select the HTML elements
-const form = document.getElementById("contact-form");
-const firstNameInput = document.getElementById("first-name");
-const lastNameInput = document.getElementById("last-name");
-const contactMessage = document.getElementById("contact-message");
 
-// Listen for form submission
-form.addEventListener("submit", function(event) {
+// SECTION 3: Read your object properties.
 
-    // Prevent the page from refreshing
-    event.preventDefault();
+console.log("Hello, World!");
+console.log(contacts[0]);
+console.log(contacts[0].title);
+console.log(contacts[0].topic);
+console.log(contacts[0].minutes);
 
-    // Get and trim the name values
-    const firstName = firstNameInput.value.trim();
-    const lastName = lastNameInput.value.trim();
 
-    // Check whether both name fields are empty
-    if (firstName === "" && lastName === "") {
+// SECTION 4: Define your rendering function.
 
-        contactMessage.textContent =
-            "Please enter your first name, last name, or both.";
+function renderActivities(items) {
 
-    } else {
+    activityList.replaceChildren();
 
-        // Combine the names
-        const fullName = `${firstName} ${lastName}`.trim();
+    for (const contact of items) {
 
-        // Display the greeting
-        contactMessage.textContent =
-            `Hello, ${fullName}! Thank you for reaching out.`;
+        const listItem = document.createElement("li");
 
+        listItem.textContent = `Name: ${contact.title} | Department: ${contact.topic} | Response Time: ${contact.minutes} minutes`;
+
+        activityList.append(listItem);
     }
 
-});
+    activityStatus.textContent = `Showing ${items.length} contacts.`;
+
+}
+
+
+// SECTION 5: Display your contacts.
+
+renderActivities(contacts);
+
+
