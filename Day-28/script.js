@@ -42,7 +42,6 @@ function renderActivities(items) {
     activityList.replaceChildren();
 
     for (const contact of items) {
-
         const listItem = document.createElement("li");
 
         listItem.textContent = `Name: ${contact.title} | Department: ${contact.topic} | Response Time: ${contact.minutes} minutes`;
@@ -51,7 +50,6 @@ function renderActivities(items) {
     }
 
     activityStatus.textContent = `Showing ${items.length} contacts.`;
-
 }
 
 

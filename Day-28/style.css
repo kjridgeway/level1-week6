@@ -63,5 +63,42 @@ h2 {
     margin-top: 20px;
 }
 
+/* Responsive layout and readable spacing */
+* {
+    box-sizing: border-box;
+}
 
+main {
+    width: 100%;
+}
+
+#activity-list li {
+    overflow-wrap: anywhere;
+}
+
+/* Visible keyboard focus */
+:focus-visible {
+    outline: 3px solid #d18b27;
+    outline-offset: 4px;
+}
+
+/* Small screen layout */
+@media (max-width: 480px) {
+    header {
+        padding: 18px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    #activity-list li {
+        padding: 12px;
+    }
+}
 
