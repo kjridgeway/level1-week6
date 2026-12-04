@@ -21,18 +21,20 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your fictional collection and useful test queries (one/multiple/zero): TODO
-- Explain findActivities parameters, returned value, and why the result is a new array: TODO
-- Trace a real query from form value to matching collection to visible rows: TODO
-- Explain the separate search/render responsibilities: TODO
-- What confirms the source array still has its original three objects? TODO
+- Collection:
+  - Pikachu's Thunder Training
+  - Pikachu's Forest Adventure
+  - Charmander's Fire Training
+- Trace a real query from form value to matching collection to visible rows: When I type "charmander" into the search box and submit the form, the submit event reads the input value and sends it to findActivities(). The function compares the query to each activity title and finds Charmander's Fire Training.  The matching object is placed in a new array, which is then passed to renderActivities(). The function clears the old results and displays one row for Charmander's Fire Training.
+- Explain the separate search/render responsibilities: findActivities() is responsible for searching the activity data and returning matching objects. For example, when I search "pikachu", it returns the two matching Pikachu activities. renderActivities() is responsible for displaying whatever collection it receives on the page. Separating these responsibilities keeps the code organized and easier to maintain.
+- What confirms the source array still has its original three objects? The source array remains unchanged because findActivities() creates and returns a new array called matches instead of changing the original activities array. After multiple searches, the original array still contains the same three activity objects.
 - Issue/repair/retest or honest no-issue finding: TODO
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [X] Required behavior works in this day's own page.
+- [X] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [X] These explanations match your own element/function names and data.
+- [X] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.

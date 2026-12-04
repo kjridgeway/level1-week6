@@ -1,3 +1,95 @@
 /* Day 29 TODO: add readable spacing, wrapping, and responsive layout. */
 /* TODO: give keyboard focus a clearly visible style. */
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 1rem;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header,
+main,
+footer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #cc0000;
+}
+
+form {
+  margin: 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+label {
+  width: 100%;
+  font-weight: bold;
+}
+
+input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #990000;
+}
+
+input:focus,
+button:focus,
+a:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+#status {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+#results {
+  list-style: none;
+  padding: 0;
+}
+
+#results li {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+#results h2 {
+  margin-top: 0;
+  color: #cc0000;
+}
+
+@media (max-width: 480px) {
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
