@@ -1,51 +1,31 @@
 
 <!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 26 — Contact Us</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Day 28 — Contact Directory</title>
+      <link rel="stylesheet" href="./style.css">
+      <script src="./script.js" defer></script>
+  </head>
 
-<body>
+  <body>
     <header>
-        <h1>Contact Us</h1>
+      <h1>Contact Directory</h1> <!-- I wanted to make this more of a contact directory instead of my original contact form -->
     </header>
-
     <main>
+      <section aria-label="directory-heading">
+        <h2 id="directory-heading">Meet Our Team</h2>
         <p>
-            We would like to hear from you!
-            Please fill out the form below and we will get back to you
-            as soon as possible.
+          Have a question or need assistance? Browse  our team directory to find the right person to help you.
         </p>
+        <ul id="activity-list" aria-label="Team contacts">
 
-        <form id="contact-form" aria-label="Contact Form">
+        </ul>
+        <p id="activity-status" aria-live="polite" role="status">
 
-            <label for="first-name">First Name:</label>
-            <input type="text" id="first-name" name="first-name">
-
-            <label for="last-name">Last Name:</label>
-            <input type="text" id="last-name" name="last-name">
-
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email">
-
-            <label for="message">Message:</label>
-            <textarea id="message" name="message"></textarea>
-
-            <button type="submit">Send Message</button>
-
-        </form>
-
-        <p id="contact-message" aria-live="polite" role="status"></p>
-
+        </p>
+      </section>
     </main>
-
-    <footer>
-        <p><a href="../index.html">Back to daily exercises</a></p>
-    </footer>
-</body>
+  </body>
 </html>
-
