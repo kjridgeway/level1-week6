@@ -1,41 +1,40 @@
-# Day 30: Regression and repository review
+ 
 
-**Class:** Friday, December 4, 2026.
+# Day 28: Render activity objects
 
-**Value:** Up to 1 point within Assignment 1's 5 points.
+**Class:** Wednesday, December 2, 2026
+
+**Assignment:** Part of Assignment 1; this day earns up to 1 of its 5 points.
 
 **Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
 
-Today's source under review is **`daily-exercises/day-27/`**. Do not create another app in Day 30. Open [the existing Day 29 page](../day-27/index.html) in a browser, or use the daily navigation. Day 30 has only this README and [TESTS.md](TESTS.md).
+## Files and run instructions
 
-## Work step by step
+From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`, and `script.js`. This README and `TESTS.md` stay beside those files. Save everything. Open this folder's `index.html` in a browser from Finder/File Explorer, or follow [the exercise navigation](../index.html). Refresh after edits and use the browser Console. Do not run the DOM script with Node.
 
-1. Review Day 29's original requirements and last observations. Run initial-all, known-match, no-match, spaces-reset, Enter, and Console checks again. Record actual observations in Day 30's test table.
-2. If a failure occurs, explain the symptom, identify the responsible Day 29 file, repair that file, and rerun affected checks. If no failure occurs, say so honestly; explain one plausible regression and a check that would catch it rather than inventing a failure.
-3. Open root `index.html` and verify its links reach the exercise navigation and mini-project. Check the four exercise links. Keep the provided navigation working.
-4. For the shared repository's Pages setup, select `main` and `/ (root)` in your own GitHub repository's Settings → Pages. Record the actual branch/folder. Assignment 2 assesses the deployed mini-project itself; Day 30's point concerns regression and repository workflow, not a second deployment grade.
-5. Inspect `git status` and `git diff`. Look for unintended files and private information. Commit intended changes and push. Open GitHub and compare its latest code with your saved/committed files. Record the commit hash or URL you actually checked. A local commit without a push is not enough.
-6. Open your root repository URL in a signed-out/private browser window. Verify public read access and current files. Complete the root README links and repository/live URL fields. Record what remains, or “no known remaining issue.”
-7. Commit/push the completed notes and check them on GitHub. No fixed number of commits is required. Submit the root repository URL to Moodle Assignment 1; separately submit that same URL to Assignment 2 when its folder is ready.
+## Build it step by step
 
-## Your review notes
+1. In `index.html`, add a meaningful heading, empty list, and polite result-count/status paragraph. Keep external CSS and deferred script links.
+2. In `script.js`, create three original fictional activity objects in an array. Use the same properties on every object: `title` string, `topic` string, and `minutes` number.
+3. Read an object's properties and explain the difference between the object at index `0` and that object's `.title` value.
+4. Define `renderActivities(items)`. Clear the previous rows with `.replaceChildren()` before looping. Use `for...of`, `document.createElement`, `.textContent`, and `.append()` to create fresh rows showing title, topic, and duration with labels. Do not use `innerHTML`.
+5. Update the visible count accurately. Render the full array on load. Test repeat rendering and `renderActivities([])`, then restore the normal three-item initial render. An empty collection must remove old rows.
+6. Save, open this day's `index.html` in a browser, complete `TESTS.md`, repair/retest, then commit/push and inspect GitHub. No search form is required today.
 
-- Browser/date and exact Day 29 file or preview path: TODO
-- Regression sequence and actual result summary: TODO
-- Actual failure/repair/retest, OR plausible regression with a specific detecting test: TODO
-- Root and exercise navigation checks: TODO
-- Pages branch/folder selected: TODO
-- Commands or GitHub UI used to inspect/commit/push: TODO
-- Remote source commit hash/URL actually verified: TODO
-- What confirms the GitHub files match your intended saved work? TODO
-- Signed-out public repository check: TODO
-- Remaining issue/next step, or “no known remaining issue”: TODO
+## Explain your own work
+
+- Your object shape and three fictional records: TODO
+- Explain `activities[0]` versus `activities[0].title` using your values: TODO
+- Your render function and selected container/status IDs: TODO
+- Why clear before looping? TODO
+- Actual repeat/empty-array test and how you restored initial display: TODO
+- Issue/repair/retest or honest no-issue finding: TODO
 
 ## Ready for review
 
-- [ ] Existing Day 29 app has been retested and findings recorded honestly.
-- [ ] No duplicate Day 30 HTML/JavaScript app was made.
-- [ ] Root navigation and public/current repository checks are documented.
-- [ ] [TESTS.md](TESTS.md) is complete and the notes are visibly pushed.
+- [ ] Required behavior works in this day's own page.
+- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [ ] These explanations match your own element/function names and data.
+- [ ] Intended changes are committed, pushed, and visible in your public repository.
 
-[Back to root README](../../README.md). Mini-project local/deployed test results belong in `mini-project/TESTS.md` and earn their own Assignment 2 credit.
+[Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
