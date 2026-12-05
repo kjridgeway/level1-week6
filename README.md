@@ -5,7 +5,7 @@
 **Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
 
 This is an independent app inside the same public `level1-week6` repository as your daily exercises. Build your own fictional workshop collection, not a copy of the Community Learning Hub demo or a renamed daily exercise. The full assignment/rubric and study guides are in your Week 6 student pack.
-
+<h3>[(https://kjridgeway.github.io/level1-week6/)]</h3>
 ## 1. Plan your app
 
 <h2><wbr>
