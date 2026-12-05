@@ -1,20 +1,176 @@
-<!doctype html>
+
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workshop finder — incomplete starter</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <header><h1>TODO: your fictional workshop finder</h1></header>
-    <main>
-      <p>Incomplete starter. Follow this folder's README to plan, build, test, and publish your own app.</p>
-      <!-- TODO: labeled search form, result container, polite status, and useful instructions. -->
-    </main>
-    <footer>
-      <p><a href="../index.html">Back to Week 6</a></p>
-    </footer>
-  </body>
+
+<head>
+  <!-- Character encoding and responsive viewport settings. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Browser tab title. -->
+  <title>Patient Directory | Healthcare Services</title>
+
+  <!-- External stylesheet. -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Load JavaScript after the HTML has been parsed. -->
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Main site header. -->
+  <header class="site-header">
+    <div class="header-content">
+
+      <!-- Healthcare organization branding. -->
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">+</span>
+
+        <div class="brand-text">
+          <p class="brand-name">CarePoint</p>
+          <p class="brand-subtitle">Healthcare Services</p>
+        </div>
+      </div>
+
+      <!-- Identifies the purpose of the application. -->
+      <p class="header-label">Patient Management</p>
+
+    </div>
+  </header>
+
+
+  <!-- Main application content. -->
+  <main class="main-content">
+
+    <!-- Page introduction and application purpose. -->
+    <section class="welcome-section">
+      <p class="eyebrow">PATIENT SERVICES</p>
+
+      <h1>Patient Directory</h1>
+
+      <p class="welcome-description">
+        Search the patient directory to quickly locate a patient
+        using their first name, last name, or date of birth.
+      </p>
+    </section>
+
+
+    <!-- Patient search section. -->
+    <section class="search-section" aria-labelledby="search-heading">
+
+      <div class="section-heading">
+        <div>
+          <h2 id="search-heading">Find a Patient</h2>
+
+          <p>
+            Enter patient information below to search the directory.
+          </p>
+        </div>
+      </div>
+
+
+      <!-- Search form used to submit patient lookup requests. -->
+      <form id="searchForm" class="search-form">
+
+        <div class="search-field">
+
+          <!-- Visible label associated with the search input. -->
+          <label for="patientSearch">
+            Patient Name or Birthdate
+          </label>
+
+          <!-- Accepts first name, last name, or birthdate searches. -->
+          <input
+            type="text"
+            id="patientSearch"
+            name="patientSearch"
+            placeholder="Enter first name, last name, or MM/DD/YYYY"
+            aria-describedby="search-help"
+            autocomplete="off"
+          >
+
+        </div>
+
+        <!-- Native submit button supports mouse and keyboard use. -->
+        <button type="submit" class="search-button">
+          <span aria-hidden="true">⌕</span>
+          Search Patients
+        </button>
+
+      </form>
+
+
+      <!-- Explains how to restore the complete patient directory. -->
+      <p id="search-help" class="search-help">
+        Leave the search field empty and select Search Patients
+        to restore the complete directory.
+      </p>
+
+    </section>
+
+
+    <!-- Patient search results section. -->
+    <section
+      id="patient-results"
+      class="results-section"
+      aria-labelledby="results-heading"
+    >
+
+      <div class="results-header">
+
+        <div>
+          <h2 id="results-heading">Patient Records</h2>
+
+          <p class="results-description">
+            Available patient directory records
+          </p>
+        </div>
+
+        <span class="directory-label">
+          DIRECTORY
+        </span>
+
+      </div>
+
+
+      <!-- JavaScript updates this message with the current result count
+           or a message when no matching patients are found. -->
+      <p
+        id="status"
+        class="status-message"
+        role="status"
+        aria-live="polite"
+      >
+        Loading patient records...
+      </p>
+
+
+      <!-- JavaScript creates and displays patient cards here. -->
+      <div id="results" class="patient-results">
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer information and educational-use disclaimer. -->
+  <footer class="site-footer">
+
+    <p>
+      CarePoint Healthcare Services
+    </p>
+
+    <p class="footer-disclaimer">
+      Educational demonstration only. All patient records are fictional.
+      Do not enter real patient information.
+    </p>
+
+  </footer>
+
+</body>
 </html>
+

@@ -8,12 +8,42 @@ This is an independent app inside the same public `level1-week6` repository as y
 
 ## 1. Plan your app
 
-- Theme and intended visitor: TODO
-- User story (“As a ..., I want ..., so that ...”): TODO
-- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use: TODO
-- Three original fictional workshop objects: TODO
-- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): TODO
-- Planned exact queries for one match, multiple matches, and no match: TODO
+<h2><wbr>
+
+- Theme and intended visitor: Patient Directory Search
+- User story (“As a ..., I want ..., so that ...”): A fictional administrative staff member who needs to locate a patient record using a patient's first name, last name, or birthdate.
+- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use
+  - Initial display: When the page loads, all three fictional patient records are displayed
+  - First-name matching: Entering a patient's first name or a meaningful portion of it displays matching records
+  - Last-name matching: entering a patient's last name or a meaningful portion of it displays matching records
+  - Birthdate: entering a patient's birthdate displays the corresponding matching record
+  - Multiple matches: Entering a search term shared by multiple patient records displays every matching record
+  - No Matches: Entering information that does not match any record removes the previous results and displays a helpful no-match message
+  - Reset: Submitting an empty or whitespace-only search restores all three patient records.
+  - Keyboard accessibility: Pressting Enter submits the search without refreshing the page
+    Repeated searches: Performing multiple searches does not duplicate records or modify the original patient collection
+  - Case-insensitive matching: Searches work regardless of capitalization
+- Three original fictional workshop objects: firstName, lastName, birthdate
+  - **Example Collection**
+    - First Name: Avery | Last Name: Bennett | Birthdate: 04/12/1988
+    - First Name: Jordan | Last Name: Bennett | Birthdate: 09/23/1992
+    - First Name: Morgan | Last Name: Ellis | Birthdate: 04/12/1988
+- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`):
+  - firstName- Patient's first name
+  - lastName - Patient's last name
+  - birthdate - Patient's date of birth
+- Planned exact queries for one match, multiple matches, and no match:
+  - One Match:
+    - Avery - returns Avery Bennett
+    - Ellis - Returns Morgan Ellis
+  - Multiple Matches:
+    - Bennett - Returns Avery Bennett and Jordan Bennett
+    - 04/12/1988 - Returns Avery Bennett and Morgan Ellis
+  - No Match
+    - Taylor - returns no records
+  - Reset
+    - Empty string ("") - Returns no records
+    - Whitespace ("    ") - Also restores all three patient records
 
 Choose titles so a meaningful fragment can match at least two. Display each title and both useful properties. Keep the original array as the complete collection throughout searching. Do not collect real names, contact details, or other private information.
 
