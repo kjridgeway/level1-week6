@@ -23,12 +23,26 @@ From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your object shape and three fictional records: TODO
-- Explain `activities[0]` versus `activities[0].title` using your values: TODO
-- Your render function and selected container/status IDs: TODO
-- Why clear before looping? TODO
-- Actual repeat/empty-array test and how you restored initial display: TODO
-- Issue/repair/retest or honest no-issue finding: TODO
+- Your object shape and three fictional records:
+  - Title- contact's name (string)
+  - topic - department or area of assistance (string)
+  - minutes - expected response time (number)
+  - Fictional Records:
+    - Kelli Ridgeway - Customer Experience - 15 minutes
+    - Morgan Ellis - Technical Support - 30 minutes
+    - Jamie Parker - General Inquiries - 10 minutes
+- Explain `activities[0]` versus `activities[0].title` using your values:
+  - contacts[0] accesses the first complete object in the array, which contains the name, department and response time for Kelli Ridgeway
+  - contacts[0].title accesses only the title property of that object and returns "Kelli Ridgeway"
+- Your render function and selected container/status IDs:
+  - The renderActivities(items) function loops through the contact objects, creates individual list items, and displays their information
+    - #activity-list is the HTML contiainer where contact entries are displayed
+    - #activity-stuatus displays the number of contacts currently shown.
+- Why clear before looping?
+  - activityList.replaceChildren() removes existing list items before generating new ones. This prevents duplicate contacts from appearing when the rendering function runs multiple times.
+- Actual repeat/empty-array test and how you restored initial display:
+  - The rendering function can be tested by calling renderActivities (contacts) multiple times to verify that contacts do not duplicate. Calling renderActivities([]) should clear the directory and display "Showing 0 contacts." Calling renderActivities(contacts) again restores the original three contacts.
+- Issue/repair/retest or honest no-issue finding: No issues were identified in the provided  Javascript file
 
 ## Ready for review
 
