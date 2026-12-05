@@ -1,3 +1,4 @@
+
 // Mini-project TODO: create your OWN three-object fictional workshop collection.
 // TODO: define a reusable function returning a NEW array of normalized title matches.
 // TODO: use for...of and push; preserve the original data; blank means all.
@@ -39,6 +40,8 @@ const searchInput = document.querySelector("#patientSearch");
 const resultsContainer = document.querySelector("#results");
 const statusMessage = document.querySelector("#status");
 
+console.log("Patient directory search script loaded successfully.");
+
 
 // 3. Create a reusable search function.
 // This function accepts a collection and a search query.
@@ -46,18 +49,27 @@ const statusMessage = document.querySelector("#status");
 // The original patients collection is never modified.
 
 function findPatients(items, query) {
-  // Remove unnecessary spaces and ignore capitalization.
-  const normalizedQuery = query.trim().toLowerCase();
+
+  // Remove leading and trailing whitespace from the search input.
+  const trimmedQuery = query.trim();
+
+  // Convert the trimmed search input to lowercase.
+  // This makes the search ignore capitalization.
+  const normalizedQuery = trimmedQuery.toLowerCase();
 
   // Create a new array to store matching patients.
   const results = [];
 
   // Examine each patient in the original collection.
   for (const patient of items) {
+
     // Normalize each patient property for comparison.
     const firstName = patient.firstName.toLowerCase();
     const lastName = patient.lastName.toLowerCase();
     const birthdate = patient.birthdate.toLowerCase();
+
+    // Combine the first and last names to support full-name searches.
+    const fullName = `${firstName} ${lastName}`;
 
     // Include the patient if the query matches any property.
     // An empty query returns every patient.
@@ -65,6 +77,7 @@ function findPatients(items, query) {
       normalizedQuery === "" ||
       firstName.includes(normalizedQuery) ||
       lastName.includes(normalizedQuery) ||
+      fullName.includes(normalizedQuery) ||
       birthdate.includes(normalizedQuery)
     ) {
       results.push(patient);
@@ -81,11 +94,13 @@ function findPatients(items, query) {
 // It clears previous results before creating new patient records.
 
 function renderPatients(items) {
+
   // Remove previously displayed patient records.
   resultsContainer.replaceChildren();
 
   // Loop through the supplied patient collection.
   for (const patient of items) {
+
     // Create a container for the individual patient.
     const patientCard = document.createElement("article");
 
@@ -130,6 +145,7 @@ function renderPatients(items) {
 // and the Enter key.
 
 searchForm.addEventListener("submit", (event) => {
+
   // Prevent the browser from refreshing the page.
   event.preventDefault();
 
@@ -151,3 +167,17 @@ searchForm.addEventListener("submit", (event) => {
 // The original collection is passed directly to the renderer.
 
 renderPatients(patients);
+
+// Test the search function.
+const testResults = findPatients(patients, "  Avery Bennett  ");
+
+// Check whether a new array was returned.
+console.log(
+  "New array returned:",
+  testResults !== patients
+);
+
+console.log(
+  "Original collection unchanged:",
+  patients.length === 3
+);
