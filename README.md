@@ -55,9 +55,10 @@ This is an independent app inside the same public `level1-week6` repository as y
 [Public Repository](https://github.com/kjridgeway/level1-week6)
 [Live-Project](https://kjridgeway.github.io/level1-week6/)
 Pages branch/folder: main/(root), verified in Settings → Pages on 12/7/2026
-Tested source-code commit hash/URL: [Root exercise navigation](https://github.com/kjridgeway/level1-week6/commit/85126be94726308db27c159133a3ebccb30ac4cf)
-Deployed browser/Date: Not rechecked after the navigation push; local root navigation checked in Chrome on 12/7/2026
+Daily navigation: the mini-project links to Days 26–29, and each daily page has a Home link back to the mini-project plus links to all four exercises.
+Tested source-code commit hash/URL: [Mini-project and exercise navigation](https://github.com/kjridgeway/level1-week6/commit/4a3c835cbb6c64d451aa0699a73d7b292f016410)
+Deployed browser/Date: Prior root links were clicked in Chrome on 12/7/2026; new Home/exercise links were checked against local page paths. Live Pages was not rechecked after commit 4a3c835.
 Final documentation pushed: Completed
-Latest pages status/site checked: Pages build/deployment succeeded for commit 85126be; rendered live page was not rechecked
-Remaining issues: Latest commit was verified via GitHub contents API but not in an Incognito browser after refresh; review public author-email metadata.
+Latest pages status/site checked: Deployment succeeded for commit 85126be; deployment and rendered site for 4a3c835 were not checked.
+Remaining issues: Latest source was not rechecked in an Incognito browser or on the rendered Pages site; review public author-email metadata.
 
