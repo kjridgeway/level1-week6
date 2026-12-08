@@ -123,6 +123,54 @@ body {
   letter-spacing: 0.5px;
 }
 
+.exercise-navigation {
+  border-top: 1px solid var(--border);
+}
+
+.exercise-navigation-inner {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 10px 0;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+
+  color: var(--heading);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.exercise-navigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exercise-navigation a {
+  display: inline-block;
+  padding: 4px 9px;
+
+  border-radius: 5px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.exercise-navigation a:hover {
+  background-color: var(--primary-light);
+  text-decoration: underline;
+}
+
+.exercise-navigation a:focus-visible {
+  outline: 3px solid #58a9a3;
+  outline-offset: 2px;
+}
+
 
 /* 3. Main page layout */
 
