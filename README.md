@@ -54,10 +54,10 @@ This is an independent app inside the same public `level1-week6` repository as y
 ## Links
 [Public Repository](https://github.com/kjridgeway/level1-week6)
 [Live-Project](https://kjridgeway.github.io/level1-week6/)
-Pages branch/folder: Not independently verified in Settings → Pages; README previously stated main/(root)
-Tested source-code commit hash/URL: [Day 29 markup fix](https://github.com/kjridgeway/level1-week6/commit/2773192aefcb40812cb4f797646d68c841235daa)
-Deployed browser/Date: VS Code integrated browser (Chromium 150.0.7871.250), 12/7/2026; live site displayed the patient directory
+Pages branch/folder: main/(root), verified in Settings → Pages on 12/7/2026
+Tested source-code commit hash/URL: [Root exercise navigation](https://github.com/kjridgeway/level1-week6/commit/85126be94726308db27c159133a3ebccb30ac4cf)
+Deployed browser/Date: Not rechecked after the navigation push; local root navigation checked in Chrome on 12/7/2026
 Final documentation pushed: Completed
-Latest pages status/site checked: Live URL responded on 12/7/2026; Pages settings were not independently checked
-Remaining issues: Root exercise-navigation links and signed-out browser check remain; verify Pages settings and whether public author-email metadata is intended.
+Latest pages status/site checked: Pages build/deployment succeeded for commit 85126be; rendered live page was not rechecked
+Remaining issues: Latest commit was verified via GitHub contents API but not in an Incognito browser after refresh; review public author-email metadata.
 
