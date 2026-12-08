@@ -57,8 +57,8 @@ This is an independent app inside the same public `level1-week6` repository as y
 Pages branch/folder: main/(root), verified in Settings → Pages on 12/7/2026
 Daily navigation: the mini-project links to Days 26–29, and each daily page has a Home link back to the mini-project plus links to all four exercises.
 Tested source-code commit hash/URL: [Mini-project and exercise navigation](https://github.com/kjridgeway/level1-week6/commit/4a3c835cbb6c64d451aa0699a73d7b292f016410)
-Deployed browser/Date: Prior root links were clicked in Chrome on 12/7/2026; new Home/exercise links were checked against local page paths. Live Pages was not rechecked after commit 4a3c835.
+Deployed browser/Date: Chrome, 12/7/2026; after the successful Pages deployment for `901965a`, checked the root and all four exercise pages. Day 29's `charmander`, `bulbasaur`, and spaces-reset sequence passed.
 Final documentation pushed: Completed
-Latest pages status/site checked: Deployment succeeded for commit 85126be; deployment and rendered site for 4a3c835 were not checked.
-Remaining issues: Latest source was not rechecked in an Incognito browser or on the rendered Pages site; review public author-email metadata.
+Latest pages status/site checked: Pages deployment succeeded for commit `901965a`; live root/exercise navigation and Day 29 regression were checked in Chrome.
+Remaining issues: Latest files were not rechecked in a signed-out GitHub browser; review public author-email metadata.
 
