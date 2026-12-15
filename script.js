@@ -9,10 +9,8 @@
 
 // Mini Project: Patient Directory Search
 
-// 1. Create the original collection of three fictional patients.
-// Each patient has the same three properties:
-// firstName, lastName, and birthdate.
-
+//Data for patients in the directory. Each patient is represented as an object with three properties: firstName, lastName, and birthdate. 
+// The collection is stored in an array called patients.
 const patients = [
   {
     firstName: "Avery",
@@ -43,7 +41,7 @@ const statusMessage = document.querySelector("#status");
 console.log("Patient directory search script loaded successfully.");
 
 
-// 3. Create a reusable search function.
+// SEARCH FUNCTION
 // This function accepts a collection and a search query.
 // It returns a NEW array containing matching patients.
 // The original patients collection is never modified.
@@ -73,6 +71,8 @@ function findPatients(items, query) {
 
     // Include the patient if the query matches any property.
     // An empty query returns every patient.
+    // || means "or" in this context, so if any of the conditions are true, the patient is included in the results.
+    // && means "and" in this context, so if all of the conditions are true, the patient is included in the results.
     if (
       normalizedQuery === "" ||
       firstName.includes(normalizedQuery) ||
@@ -80,7 +80,7 @@ function findPatients(items, query) {
       fullName.includes(normalizedQuery) ||
       birthdate.includes(normalizedQuery)
     ) {
-      results.push(patient);
+      results.push(patient); //TO PRESERVE THE ORIGINAL PATIENT RECORDS, WE PUSH THE MATCHING PATIENT INTO THE NEW RESULTS ARRAY.
     }
   }
 
@@ -89,7 +89,7 @@ function findPatients(items, query) {
 }
 
 
-// 4. Create a separate rendering function.
+// 4. RENDER FUNCTION
 // This function receives the collection to display.
 // It clears previous results before creating new patient records.
 
@@ -125,6 +125,7 @@ function renderPatients(items) {
     resultsContainer.append(patientCard);
   }
 
+  //STATUS MESSAGES
   // Update the visible status with the current result count.
   const patientCount = items.length;
 
@@ -140,7 +141,7 @@ function renderPatients(items) {
 }
 
 
-// 5. Listen for form submissions.
+// 5. FORM SUBMISSION
 // This allows the search to work with both the submit button
 // and the Enter key.
 
