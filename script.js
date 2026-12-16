@@ -148,9 +148,8 @@ function renderPatients(items) {
 // and to keep the search input available for another search.
 // The event listener is attached to the form element, not the button.
 // The event listener is triggered when the form is submitted, either by clicking the button or pressing Enter.
-searchForm.addEventListener("submit", handleSearchSubmit);
+searchForm.addEventListener("submit", (event) => {
 
-function handleSearchSubmit(event) {
   // Prevent the browser from refreshing the page.
   event.preventDefault();
 
