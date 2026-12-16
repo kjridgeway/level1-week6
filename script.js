@@ -148,7 +148,11 @@ function renderPatients(items) {
 // and to keep the search input available for another search.
 // The event listener is attached to the form element, not the button.
 // The event listener is triggered when the form is submitted, either by clicking the button or pressing Enter.
-searchForm.addEventListener("submit", (event) => {
+// Event listener to the form
+searchForm.addEventListener("submit", handleSearchSubmit);
+
+// Handle form submission
+function handleSearchSubmit(event) {
 
   // Prevent the browser from refreshing the page.
   event.preventDefault();
@@ -164,7 +168,7 @@ searchForm.addEventListener("submit", (event) => {
 
   // Keep the search input available for another search.
   searchInput.focus();
-});
+}
 
 
 // 6. Display all three fictional patients when the page loads.
